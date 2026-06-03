@@ -1,12 +1,15 @@
-## Hi there 👋
+## Hi there 👋 My name is Austin Odafe
+=================================================================================
 
-<!--
-**abovelimit7/abovelimit7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer | Business Analyst | Data Analyst
+---------------------------------------------------------------------------------
+
+* 🖥️  GitHub profile (https://github.com/abovelimit7)
 * 🖥️  See my work via [LinkedIn](https://linkedin.com/in/augustine-onovroke)
 * ✉️  Contact me via [Email](mailto:austin.onovroke@outlook.com)
 * 🤝  Open to Business Analysis, Delivery Management, and Data Engineering roles — also happy to collaborate on public sector, health-tech, or data pipeline projects
 * 📖  Hobbies: Football, Travel, Staying current with digital and data trends
-* 😊  Charisma: Stakeholder Whisperer, Problem Solver, Good Sense of Humour
+* 😊  Charisma: Stakeholder Engagement, Problem Solver, Good Sense of Humour
 
 
 ### About Me
@@ -24,4 +27,4 @@ In another, I led the delivery of a radiology digital solution across an NHS Tru
 My combination of public sector delivery experience and growing data engineering capability means I can operate at both the strategic and technical layer — understanding what data needs to do for the business, and increasingly, how to build it.
 
 I am open to opportunities in Business Analysis, Delivery Management, or Data Engineering — particularly in environments where the work has real impact on people's lives.
--->
+
